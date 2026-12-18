@@ -1,6 +1,6 @@
 # Enterprise AI Enablement: Microsoft Copilot for Customer Executives
 
-An independent professional portfolio project by Chatara McCray. This browser-based practice environment shows how Federal and SLED customer executives might use enterprise-approved AI to improve account management without handling real customer records.
+An independent professional portfolio project by Chatara McCray. This browser-based practice environment shows how Federal and SLED customer executives might use AI-assisted workflows to improve account management without handling real customer records.
 
 ## Try it
 
@@ -9,7 +9,7 @@ Open https://strategicallyabundantexec.github.io/copilot-enablement/ or open ind
 1. Choose a fictional account and a workflow.
 2. Review the evidence and baseline deliverable.
 3. Select the Copilot availability mode. Review the synthetic data confirmation, then copy or download the structured prompt.
-4. If permitted, use it with your actual approved Copilot environment. The site itself does not execute Copilot, access CRM or simulate a real AI response.
+4. If permitted, use it with a Copilot environment permitted by your organization. The site itself does not execute Copilot, access CRM or simulate a real AI response.
 5. Compare the output with the baseline and mark the validation checks.
 6. Measure manual and AI-assisted task elapsed times including review. Export a benchmark log. Weekly time saved is projected from the entered comparison and frequency, not a measured corporate performance claim.
 
