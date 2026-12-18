@@ -14,8 +14,9 @@ verify(classify("zebra kiwi nonsense").matches.length===0,"abstention");
 verify($("accounts").innerHTML.includes("Cedarline Health"),"table render");
 $("filter").value="High";renderTable();verify(!$("accounts").innerHTML.includes("Evergreen Research"),"filter");
 $("filter").value="";selected=base[5];renderAccount();verify($("results").innerHTML.includes("Network-as-a-Service"),"selection");
+$("deal").value="10000";$("likelihood").value="40";updateDeal();verify($("incremental").textContent==="$120,000","MRR annualization");verify($("weighted").textContent==="$48,000","weighted ARR");verify($("potential").textContent==="$1,440,000","total account ARR");
 $("review").checked=true;resetBrief();verify(!$("build").disabled,"review enables");buildBrief();
-verify(briefText.includes("Evergreen Research")&&briefText.includes("weighted opportunity"),"brief");verify(promptText.includes("ONLY"),"prompt");
+verify(briefText.includes("Evergreen Research")&&briefText.includes("weighted opportunity"),"brief");verify(promptText.includes("ONLY"),"prompt");verify(briefText.includes("$10,000.00 proposed MRR")&&briefText.includes("$120,000 incremental ARR")&&briefText.includes("$48,000 weighted opportunity"),"brief expansion math");
 $("notes").value="edited";invalidate();verify($("build").disabled&&$("copy").disabled,"stale brief invalidated");
 console.log("Risk, totals, all 6 classifications, abstention, table, filter, account selection, review, brief and invalidation passed");
 `,ctx)
